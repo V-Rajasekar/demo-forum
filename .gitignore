@@ -1,0 +1,21 @@
+# OS files
+Thumbs.db
+.DS_Store
+
+# Environment files
+.env
+
+# Python virtual env
+.venv
+
+# Node modules and build
+node_modules
+dist
+
+# IDE / editor
+.vscode
+.idea
+
+# Local deploy folders
+.netlify
+.vercel
